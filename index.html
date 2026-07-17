@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Colette - Café de especialidad y repostería artesanal en un ambiente premium. Ven a visitarnos y disfruta del verdadero arte del café.">
+    <title>Café Colette | El Arte del Café de Especialidad</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-text">Colette</span>
+                <span class="logo-dot">.</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link active">Inicio</a>
+                <a href="#filosofia" class="nav-link">Filosofía</a>
+                <a href="#menu" class="nav-link">Menú</a>
+                <a href="#galeria" class="nav-link">Galería</a>
+                <a href="#ubicacion" class="nav-link">Ubicación</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contacto" class="btn btn-primary btn-sm">Reservar mesa</a>
+                <button class="mobile-menu-toggle" id="mobile-toggle" aria-label="Abrir menú">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#inicio" class="mobile-nav-link">Inicio</a>
+        <a href="#filosofia" class="mobile-nav-link">Filosofía</a>
+        <a href="#menu" class="mobile-nav-link">Menú</a>
+        <a href="#galeria" class="mobile-nav-link">Galería</a>
+        <a href="#ubicacion" class="mobile-nav-link">Ubicación</a>
+        <a href="#contacto" class="mobile-nav-link">Contacto</a>
+        <a href="#contacto" class="btn btn-primary btn-md mobile-reserve-btn">Reservar mesa</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content-wrapper">
+            <div class="hero-content">
+                <span class="hero-subtitle">Cafetería de Especialidad</span>
+                <h1 class="hero-title">El Arte de Tostar y Servir Café</h1>
+                <p class="hero-description">Un refugio diseñado para los amantes del buen café, donde cada grano es cuidadosamente seleccionado, tostado al punto perfecto y servido con pasión artesanal.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explorar Menú</a>
+                    <a href="#ubicacion" class="btn btn-secondary">Cómo Llegar</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span class="scroll-text">Desliza para explorar</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy-section" id="filosofia">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Nuestra Pasión</span>
+                <h2 class="section-title">El Ritual Detrás del Sabor</h2>
+                <div class="title-divider"></div>
+            </div>
+            
+            <div class="philosophy-grid">
+                <div class="philosophy-text-col">
+                    <h3 class="philosophy-subtitle">Café con Alma y Respeto</h3>
+                    <p class="philosophy-p">En <strong>Café Colette</strong>, entendemos el café no como una simple bebida, sino como un ritual de conexión y apreciación. Trabajamos directamente con pequeños productores en fincas de altura seleccionadas de Colombia, Etiopía y Costa Rica, garantizando un comercio justo y granos de calidad excepcional.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Origen 100% Trazable</h4>
+                                <p>Conoce la finca, la altitud de cultivo y la variedad de cada grano en tu taza.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-fire-flame-simple"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Tueste Propio Semanal</h4>
+                                <p>Tostamos en lotes pequeños para resaltar las notas naturales florales, frutales y achocolatadas.</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div class="feature-info">
+                                <h4>Baristas Certificados</h4>
+                                <p>Nuestros baristas dominan métodos de extracción de precisión como V60, Chemex y Aeropress.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="philosophy-img-col">
+                    <div class="image-wrapper">
+                        <img src="assets/barista_craft.jpg" alt="Barista vertiendo agua sobre un filtro de café Chemex" class="philosophy-img">
+                        <div class="img-accent-border"></div>
+                        <div class="glass-badge">
+                            <span class="badge-num">100%</span>
+                            <span class="badge-txt">Café de Especialidad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Menú de Selección</span>
+                <h2 class="section-title">Nuestra Carta de Especialidades</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <!-- Menu Filters -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Todo</button>
+                <button class="filter-btn" data-filter="espresso">Espresso Bar</button>
+                <button class="filter-btn" data-filter="cold">Bebidas Frías</button>
+                <button class="filter-btn" data-filter="pastry">Repostería & Salados</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menu-grid">
+                
+                <!-- Item 1: Espresso -->
+                <div class="menu-card" data-category="espresso">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Double Espresso</h4>
+                        <span class="menu-item-price">$3.20</span>
+                    </div>
+                    <p class="menu-item-desc">Doble carga de espresso de origen único con notas balanceadas de chocolate oscuro y cítricos suaves.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-droplet"></i> Intensidad 5/5</span>
+                        <span>Origen: Colombia</span>
+                    </div>
+                </div>
+
+                <!-- Item 2: Flat White -->
+                <div class="menu-card" data-category="espresso">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Colette Flat White</h4>
+                        <span class="menu-item-price">$4.50</span>
+                    </div>
+                    <p class="menu-item-desc">Doble carga de ristretto con leche texturizada de manera sedosa con una microespuma perfecta y cremosa.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-mug-hot"></i> Taza: 6oz</span>
+                        <span>Textura fina</span>
+                    </div>
+                </div>
+
+                <!-- Item 3: Latte -->
+                <div class="menu-card" data-category="espresso">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Latte de Lavanda & Miel</h4>
+                        <span class="menu-item-price">$4.90</span>
+                    </div>
+                    <p class="menu-item-desc">Espresso premium infundido con jarabe orgánico de flores de lavanda cosechadas localmente y miel pura de abeja.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-seedling"></i> Floral</span>
+                        <span>Muy popular</span>
+                    </div>
+                </div>
+
+                <!-- Item 4: Cold Brew -->
+                <div class="menu-card" data-category="cold">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Citrus Nitro Cold Brew</h4>
+                        <span class="menu-item-price">$5.20</span>
+                    </div>
+                    <p class="menu-item-desc">Café extraído en frío durante 18 horas, infusionado con nitrógeno para una textura cremosa y un toque de naranja deshidratada.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-snowflake"></i> Helado</span>
+                        <span>Textura Guinness</span>
+                    </div>
+                </div>
+
+                <!-- Item 5: Affogato -->
+                <div class="menu-card" data-category="cold">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Affogato al Pistacho</h4>
+                        <span class="menu-item-price">$5.50</span>
+                    </div>
+                    <p class="menu-item-desc">Una bola de helado artesanal de pistacho siciliano bañado con un shot caliente de espresso etíope recién extraído.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-ice-cream"></i> Postre/Café</span>
+                        <span>Dulce & Intenso</span>
+                    </div>
+                </div>
+
+                <!-- Item 6: Croissant -->
+                <div class="menu-card" data-category="pastry">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Croissant de Almendras</h4>
+                        <span class="menu-item-price">$4.80</span>
+                    </div>
+                    <p class="menu-item-desc">Hojaldre de mantequilla francesa, horneado diariamente con relleno de crema frangipane y almendras fileteadas tostadas.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-cookie"></i> Hojaldre</span>
+                        <span>Fresco del día</span>
+                    </div>
+                </div>
+
+                <!-- Item 7: Cheesecake -->
+                <div class="menu-card" data-category="pastry">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Cheesecake de Matcha & Frutos Rojos</h4>
+                        <span class="menu-item-price">$6.00</span>
+                    </div>
+                    <p class="menu-item-desc">Cheesecake cremoso horneado con té matcha ceremonial japonés sobre base crujiente y coulis casero de frambuesas.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-cake-candles"></i> Especialidad</span>
+                        <span>Equilibrio dulce/amargo</span>
+                    </div>
+                </div>
+
+                <!-- Item 8: Tostada Aguacate -->
+                <div class="menu-card" data-category="pastry">
+                    <div class="menu-card-header">
+                        <h4 class="menu-item-title">Tostada Colette Sourdough</h4>
+                        <span class="menu-item-price">$7.50</span>
+                    </div>
+                    <p class="menu-item-desc">Rebanada gruesa de pan de masa madre tostado, puré de aguacate, tomates cherry confitados, queso feta y semillas de sésamo.</p>
+                    <div class="menu-item-meta">
+                        <span><i class="fa-solid fa-bread-slice"></i> Salado</span>
+                        <span>Desayuno/Brunch</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="galeria">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Galería Visual</span>
+                <h2 class="section-title">Capturando Momentos</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="gallery-grid">
+                
+                <div class="gallery-item large" data-src="assets/hero_bg.jpg">
+                    <img src="assets/hero_bg.jpg" alt="Interior acogedor de Café Colette">
+                    <div class="gallery-hover">
+                        <div class="gallery-hover-content">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Nuestro Espacio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="assets/latte_art.jpg">
+                    <img src="assets/latte_art.jpg" alt="Taza de latte art impecable">
+                    <div class="gallery-hover">
+                        <div class="gallery-hover-content">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Latte Art Selección</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="assets/pastries.jpg">
+                    <img src="assets/pastries.jpg" alt="Variedad de croissants finos y repostería">
+                    <div class="gallery-hover">
+                        <div class="gallery-hover-content">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Repostería Horneada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-src="assets/barista_craft.jpg">
+                    <img src="assets/barista_craft.jpg" alt="Barista filtrando café de especialidad">
+                    <div class="gallery-hover">
+                        <div class="gallery-hover-content">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            <span>Métodos de Extracción</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section (Map and Contact info) -->
+    <section class="location-section" id="ubicacion">
+        <div class="container">
+            <div class="location-grid">
+                
+                <!-- Left: Contact Details Card -->
+                <div class="location-info-card reveal-left">
+                    <span class="location-card-tag">Visítanos</span>
+                    <h3 class="location-card-title">Encuentra Tu Mesa</h3>
+                    
+                    <div class="info-items">
+                        <div class="info-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div class="detail-text">
+                                <h5>Dirección</h5>
+                                <p>Paseo de la Reforma 450, Juárez, 06600 Ciudad de México, CDMX</p>
+                            </div>
+                        </div>
+
+                        <div class="info-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="detail-text">
+                                <h5>Horarios de Atención</h5>
+                                <p>Lunes a Viernes: 7:00 AM – 9:00 PM</p>
+                                <p>Sábados y Domingos: 8:00 AM – 10:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="detail-text">
+                                <h5>Reservas / Contacto</h5>
+                                <p>Tel: +52 55 1234 5678</p>
+                                <p>Email: hola@cafecolette.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-socials">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Tripadvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+
+                <!-- Right: Styled Custom Vector Map Card -->
+                <div class="location-map-card reveal-right">
+                    <div class="map-container-mock">
+                        <!-- Stylized blueprint grid overlay for premium look -->
+                        <div class="map-grid-overlay"></div>
+                        <div class="map-content">
+                            <!-- Custom SVG minimalist styled vector map -->
+                            <svg class="styled-svg-map" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Streets -->
+                                <line x1="50" y1="0" x2="50" y2="400" stroke="#2a2521" stroke-width="6" />
+                                <line x1="200" y1="0" x2="200" y2="400" stroke="#2a2521" stroke-width="12" />
+                                <line x1="320" y1="0" x2="320" y2="400" stroke="#2a2521" stroke-width="6" />
+                                
+                                <line x1="0" y1="80" x2="400" y2="80" stroke="#2a2521" stroke-width="6" />
+                                <line x1="0" y1="220" x2="400" y2="220" stroke="#2a2521" stroke-width="16" />
+                                <line x1="0" y1="340" x2="400" y2="340" stroke="#2a2521" stroke-width="6" />
+
+                                <!-- Park / Green areas -->
+                                <rect x="60" y="90" width="130" height="120" rx="8" fill="#1b241c" opacity="0.4" />
+                                <text x="125" y="155" fill="#586c59" font-size="10" font-family="'Inter', sans-serif" text-anchor="middle" letter-spacing="1">Plaza de la Paz</text>
+                                
+                                <!-- Street Names -->
+                                <text x="212" y="30" fill="#a38a75" font-size="9" font-family="'Inter', sans-serif" transform="rotate(90 212 30)" opacity="0.6" letter-spacing="1">AV. REFORMA</text>
+                                <text x="20" y="214" fill="#a38a75" font-size="9" font-family="'Inter', sans-serif" opacity="0.6" letter-spacing="1">CALLE LONDRES</text>
+
+                                <!-- Landmark Cafe Pin and Pulse -->
+                                <circle cx="200" cy="220" r="28" fill="#d4af37" opacity="0.15" class="pulse-ring" />
+                                <circle cx="200" cy="220" r="16" fill="#d4af37" opacity="0.3" class="pulse-ring-inner" />
+                                <g transform="translate(188, 203)">
+                                    <!-- Map Pin Icon Shape -->
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 9.3 12 24 12 24s12-14.7 12-24c0-6.63-5.37-12-12-12zm0 16.5c-2.48 0-4.5-2.02-4.5-4.5s2.02-4.5 4.5-4.5 4.5 2.02 4.5 4.5-2.02 4.5-4.5 4.5z" fill="#d4af37"/>
+                                </g>
+                                <text x="200" y="270" fill="#d4af37" font-size="12" font-family="'Playfair Display', serif" font-weight="bold" text-anchor="middle">Café Colette</text>
+                            </svg>
+                            
+                            <!-- Overlay CTA button over map to open actual Google Maps link -->
+                            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm map-cta-btn">
+                                <i class="fa-solid fa-location-arrow"></i> Abrir en Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contacto">
+        <div class="container container-narrow">
+            <div class="section-header text-center">
+                <span class="section-tag">Reservas & Consultas</span>
+                <h2 class="section-title">Escríbenos un Mensaje</h2>
+                <div class="title-divider"></div>
+                <p class="section-subtitle">¿Quieres reservar una mesa especial, planear un evento privado, o simplemente compartir tus comentarios? Estamos aquí para escucharte.</p>
+            </div>
+
+            <!-- Glassmorphic Form Card -->
+            <div class="contact-form-wrapper">
+                <form id="colette-contact-form" class="contact-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-name" class="form-label">Nombre Completo</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="form-name" name="name" class="form-input" placeholder="Ej. Sofía Martínez" required>
+                                <i class="fa-regular fa-user input-icon"></i>
+                            </div>
+                            <span class="error-msg" id="name-error">El nombre es requerido</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-email" class="form-label">Correo Electrónico</label>
+                            <div class="input-wrapper">
+                                <input type="email" id="form-email" name="email" class="form-input" placeholder="Ej. sofia@ejemplo.com" required>
+                                <i class="fa-regular fa-envelope input-icon"></i>
+                            </div>
+                            <span class="error-msg" id="email-error">Introduce un email válido</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="form-phone" class="form-label">Número de Teléfono (Opcional)</label>
+                            <div class="input-wrapper">
+                                <input type="tel" id="form-phone" name="phone" class="form-input" placeholder="Ej. +52 55 9876 5432">
+                                <i class="fa-solid fa-mobile-screen-button input-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-reason" class="form-label">Motivo del Contacto</label>
+                            <div class="input-wrapper">
+                                <select id="form-reason" name="reason" class="form-input form-select">
+                                    <option value="general">Consulta General</option>
+                                    <option value="reservation">Reservar una Mesa</option>
+                                    <option value="event">Evento Privado / Catering</option>
+                                    <option value="feedback">Sugerencias o Comentarios</option>
+                                </select>
+                                <i class="fa-solid fa-chevron-down input-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-message" class="form-label">Tu Mensaje</label>
+                        <div class="input-wrapper">
+                            <textarea id="form-message" name="message" class="form-input form-textarea" rows="5" placeholder="Escribe tu mensaje o detalles de tu reserva aquí..." required></textarea>
+                            <i class="fa-regular fa-comment-dots input-icon textarea-icon"></i>
+                        </div>
+                        <span class="error-msg" id="message-error">Por favor escribe tu mensaje</span>
+                    </div>
+
+                    <div class="form-submit-container">
+                        <button type="submit" class="btn btn-primary btn-block btn-submit" id="submit-btn">
+                            <span class="btn-text">Enviar Mensaje</span>
+                            <span class="btn-spinner"><i class="fa-solid fa-circle-notch fa-spin"></i></span>
+                            <i class="fa-solid fa-paper-plane btn-success-icon"></i>
+                        </button>
+                    </div>
+                </form>
+                
+                <!-- Success Message Display (hidden initially) -->
+                <div class="form-success-card" id="form-success-card">
+                    <div class="success-icon-badge">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h4>¡Mensaje Recibido!</h4>
+                    <p>Gracias por contactarnos. Nuestro equipo se comunicará contigo en breve para confirmar los detalles de tu consulta o reserva.</p>
+                    <button class="btn btn-secondary btn-sm" id="reset-form-btn">Enviar otro mensaje</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-col-about">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-text">Colette</span><span class="logo-dot">.</span>
+                    </a>
+                    <p class="footer-p">Un espacio diseñado para reconectar a través del café de especialidad y la alta pastelería en la Ciudad de México.</p>
+                    <div class="footer-badge">
+                        <i class="fa-solid fa-medal"></i>
+                        <span>Tostadores del Año 2026</span>
+                    </div>
+                </div>
+
+                <div class="footer-col-links">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#filosofia">Filosofía</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#ubicacion">Ubicación</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col-newsletter">
+                    <h4>Novedades Colette</h4>
+                    <p>Únete a nuestro club de café para recibir recetas, invitaciones a catas exclusivas y promociones de temporada.</p>
+                    <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('¡Gracias por suscribirte!'); this.reset();">
+                        <div class="newsletter-input-group">
+                            <input type="email" class="newsletter-input" placeholder="Tu correo electrónico" required aria-label="Correo para newsletter">
+                            <button type="submit" class="newsletter-btn" aria-label="Suscribirse"><i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Café Colette. Todos los derechos reservados. Diseñado con pasión.</p>
+                <div class="footer-legal">
+                    <a href="#">Aviso de Privacidad</a>
+                    <span class="dot-separator"></span>
+                    <a href="#">Términos de Servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Vista ampliada de la galería">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>
